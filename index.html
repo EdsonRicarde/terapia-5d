@@ -234,6 +234,9 @@ body.menu-open .mobile-menu{transform:none;visibility:visible}
   .g-e video{aspect-ratio:auto;height:480px;object-position:center 42%}
 }
 .g-item figcaption{position:absolute;left:16px;bottom:16px;padding:8px 16px;border-radius:999px;background:rgba(20,13,6,.66);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#f7ead0;font-size:11px;letter-spacing:.28em;text-transform:uppercase}
+.espaco-endereco{margin-top:28px;font-style:normal;line-height:1.7}
+.espaco-endereco .onde{display:block;font-family:var(--serif);font-size:19px;letter-spacing:.05em;color:var(--gold-2)}
+.espaco-endereco .rua{display:block;margin-top:2px;font-size:15px;letter-spacing:.08em;color:var(--ink-soft)}
 .espaco-cta{text-align:center;margin-top:56px}
 .espaco-cta p{color:var(--gold-2);margin-bottom:22px;font-family:var(--quote);font-style:italic;font-size:23px}
 
@@ -244,6 +247,8 @@ body.menu-open .mobile-menu{transform:none;visibility:visible}
 .sobre-copy p{margin-top:20px;color:var(--ink-soft);max-width:56ch}
 .ritual{margin-top:44px}
 .ritual h3{font-family:var(--serif);font-weight:400;font-size:24px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.ritual .tempo{margin-top:14px;font-family:var(--quote);font-style:italic;font-size:clamp(20px,3vw,23px);line-height:1.5;color:var(--gold-2);max-width:52ch}
+.ritual .tempo strong{font-weight:600;color:#f0d49a}
 .steps{list-style:none}
 .steps li{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid rgba(201,151,79,.16)}
 .steps li:first-child{border-top:1px solid rgba(201,151,79,.16);margin-top:18px}
@@ -596,6 +601,10 @@ p{text-wrap:pretty}
       <h2>Nosso espaço</h2>
       <div class="rule"></div>
       <p>É aqui que acontece o seu atendimento: um espaço preparado para acolher, desacelerar e cuidar de você por inteiro.</p>
+      <address class="espaco-endereco">
+        <span class="onde">Edifício Premium · Sala 202</span>
+        <span class="rua">R. Alwin Schrader, 223 — Centro, Blumenau - SC · 89015-000</span>
+      </address>
     </div>
     <div class="gallery">
       <figure class="g-item g-a reveal">
@@ -641,6 +650,7 @@ p{text-wrap:pretty}
 
       <div class="ritual">
         <h3>A sessão</h3>
+        <p class="tempo">Reserve esse tempo para você: é um investimento no seu cuidado, e a sessão pode durar <strong>até 2 horas</strong> — sem pressa, respeitando o ritmo do seu corpo.</p>
         <ol class="steps">
           <li><span class="n">1</span><div><b>A escuta</b><p>Você é recebido com calma. Conversamos sobre o que o seu corpo está pedindo.</p></div></li>
           <li><span class="n">2</span><div><b>O toque</b><p>Massagem relaxante e terapêutica miofascial, com técnica, presença e cuidado.</p></div></li>
